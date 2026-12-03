@@ -37,7 +37,8 @@
           "mp4": "en/01-biz-why.mp4",
           "subtitles": "en/01-biz-why.vtt",
           "chapters_vtt": "en/01-biz-why-chapters.vtt",
-          "poster": "posters/01-biz-why.jpg"
+          "poster": "posters/01-biz-why.jpg",
+          "published": "2026-11-24T15:49:14+01:00"
         },
         {
           "id": "biz-content",
@@ -71,7 +72,8 @@
           "mp4": "en/02-biz-content.mp4",
           "subtitles": "en/02-biz-content.vtt",
           "chapters_vtt": "en/02-biz-content-chapters.vtt",
-          "poster": "posters/02-biz-content.jpg"
+          "poster": "posters/02-biz-content.jpg",
+          "published": "2026-11-24T15:49:14+01:00"
         },
         {
           "id": "biz-regulatory",
@@ -117,7 +119,8 @@
           "mp4": "en/03-biz-regulatory.mp4",
           "subtitles": "en/03-biz-regulatory.vtt",
           "chapters_vtt": "en/03-biz-regulatory-chapters.vtt",
-          "poster": "posters/03-biz-regulatory.jpg"
+          "poster": "posters/03-biz-regulatory.jpg",
+          "published": "2026-11-24T15:49:14+01:00"
         },
         {
           "id": "biz-quality",
@@ -163,7 +166,8 @@
           "mp4": "en/04-biz-quality.mp4",
           "subtitles": "en/04-biz-quality.vtt",
           "chapters_vtt": "en/04-biz-quality-chapters.vtt",
-          "poster": "posters/04-biz-quality.jpg"
+          "poster": "posters/04-biz-quality.jpg",
+          "published": "2026-11-24T15:49:14+01:00"
         },
         {
           "id": "biz-project",
@@ -217,7 +221,8 @@
           "mp4": "en/05-biz-project.mp4",
           "subtitles": "en/05-biz-project.vtt",
           "chapters_vtt": "en/05-biz-project-chapters.vtt",
-          "poster": "posters/05-biz-project.jpg"
+          "poster": "posters/05-biz-project.jpg",
+          "published": "2026-11-24T15:49:14+01:00"
         },
         {
           "id": "biz-participate",
@@ -259,7 +264,8 @@
           "mp4": "en/06-biz-participate.mp4",
           "subtitles": "en/06-biz-participate.vtt",
           "chapters_vtt": "en/06-biz-participate-chapters.vtt",
-          "poster": "posters/06-biz-participate.jpg"
+          "poster": "posters/06-biz-participate.jpg",
+          "published": "2026-11-26T18:23:16+01:00"
         }
       ],
       "full": {
@@ -316,7 +322,8 @@
           "mp4": "en/07-dev-setup.mp4",
           "subtitles": "en/07-dev-setup.vtt",
           "chapters_vtt": "en/07-dev-setup-chapters.vtt",
-          "poster": "posters/07-dev-setup.jpg"
+          "poster": "posters/07-dev-setup.jpg",
+          "published": "2026-11-26T19:14:58+01:00"
         },
         {
           "id": "dev-anatomy",
@@ -350,7 +357,8 @@
           "mp4": "en/08-dev-anatomy.mp4",
           "subtitles": "en/08-dev-anatomy.vtt",
           "chapters_vtt": "en/08-dev-anatomy-chapters.vtt",
-          "poster": "posters/08-dev-anatomy.jpg"
+          "poster": "posters/08-dev-anatomy.jpg",
+          "published": "2026-11-26T19:14:58+01:00"
         },
         {
           "id": "dev-funds",
@@ -388,7 +396,8 @@
           "mp4": "en/09-dev-funds.mp4",
           "subtitles": "en/09-dev-funds.vtt",
           "chapters_vtt": "en/09-dev-funds-chapters.vtt",
-          "poster": "posters/09-dev-funds.jpg"
+          "poster": "posters/09-dev-funds.jpg",
+          "published": "2026-11-26T19:14:58+01:00"
         },
         {
           "id": "dev-portfolio",
@@ -426,7 +435,8 @@
           "mp4": "en/10-dev-portfolio.mp4",
           "subtitles": "en/10-dev-portfolio.vtt",
           "chapters_vtt": "en/10-dev-portfolio-chapters.vtt",
-          "poster": "posters/10-dev-portfolio.jpg"
+          "poster": "posters/10-dev-portfolio.jpg",
+          "published": "2026-11-26T19:14:58+01:00"
         },
         {
           "id": "dev-transactions",
@@ -468,7 +478,8 @@
           "mp4": "en/11-dev-transactions.mp4",
           "subtitles": "en/11-dev-transactions.vtt",
           "chapters_vtt": "en/11-dev-transactions-chapters.vtt",
-          "poster": "posters/11-dev-transactions.jpg"
+          "poster": "posters/11-dev-transactions.jpg",
+          "published": "2026-11-26T19:14:58+01:00"
         },
         {
           "id": "dev-regulatory",
@@ -506,7 +517,8 @@
           "mp4": "en/12-dev-regulatory.mp4",
           "subtitles": "en/12-dev-regulatory.vtt",
           "chapters_vtt": "en/12-dev-regulatory-chapters.vtt",
-          "poster": "posters/12-dev-regulatory.jpg"
+          "poster": "posters/12-dev-regulatory.jpg",
+          "published": "2026-11-26T19:14:58+01:00"
         },
         {
           "id": "dev-documents",
@@ -548,7 +560,8 @@
           "mp4": "en/13-dev-documents.mp4",
           "subtitles": "en/13-dev-documents.vtt",
           "chapters_vtt": "en/13-dev-documents-chapters.vtt",
-          "poster": "posters/13-dev-documents.jpg"
+          "poster": "posters/13-dev-documents.jpg",
+          "published": "2026-11-26T18:23:16+01:00"
         },
         {
           "id": "dev-validate",
@@ -590,7 +603,8 @@
           "mp4": "en/14-dev-validate.mp4",
           "subtitles": "en/14-dev-validate.vtt",
           "chapters_vtt": "en/14-dev-validate-chapters.vtt",
-          "poster": "posters/14-dev-validate.jpg"
+          "poster": "posters/14-dev-validate.jpg",
+          "published": "2026-11-26T19:14:58+01:00"
         },
         {
           "id": "dev-query",
@@ -624,7 +638,8 @@
           "mp4": "en/15-dev-query.mp4",
           "subtitles": "en/15-dev-query.vtt",
           "chapters_vtt": "en/15-dev-query-chapters.vtt",
-          "poster": "posters/15-dev-query.jpg"
+          "poster": "posters/15-dev-query.jpg",
+          "published": "2026-11-26T19:14:58+01:00"
         }
       ],
       "full": {
@@ -681,7 +696,8 @@
           "mp4": "en/16-prod-architecture.mp4",
           "subtitles": "en/16-prod-architecture.vtt",
           "chapters_vtt": "en/16-prod-architecture-chapters.vtt",
-          "poster": "posters/16-prod-architecture.jpg"
+          "poster": "posters/16-prod-architecture.jpg",
+          "published": "2026-11-26T18:23:16+01:00"
         },
         {
           "id": "prod-database-model",
@@ -731,7 +747,8 @@
           "mp4": "en/17-prod-database-model.mp4",
           "subtitles": "en/17-prod-database-model.vtt",
           "chapters_vtt": "en/17-prod-database-model-chapters.vtt",
-          "poster": "posters/17-prod-database-model.jpg"
+          "poster": "posters/17-prod-database-model.jpg",
+          "published": "2026-11-26T18:23:16+01:00"
         },
         {
           "id": "prod-loading",
@@ -781,7 +798,8 @@
           "mp4": "en/18-prod-loading.mp4",
           "subtitles": "en/18-prod-loading.vtt",
           "chapters_vtt": "en/18-prod-loading-chapters.vtt",
-          "poster": "posters/18-prod-loading.jpg"
+          "poster": "posters/18-prod-loading.jpg",
+          "published": "2026-11-26T18:23:16+01:00"
         },
         {
           "id": "prod-generating",
@@ -839,7 +857,8 @@
           "mp4": "en/19-prod-generating.mp4",
           "subtitles": "en/19-prod-generating.vtt",
           "chapters_vtt": "en/19-prod-generating-chapters.vtt",
-          "poster": "posters/19-prod-generating.jpg"
+          "poster": "posters/19-prod-generating.jpg",
+          "published": "2026-11-26T18:23:16+01:00"
         },
         {
           "id": "prod-operations",
@@ -893,7 +912,8 @@
           "mp4": "en/20-prod-operations.mp4",
           "subtitles": "en/20-prod-operations.vtt",
           "chapters_vtt": "en/20-prod-operations-chapters.vtt",
-          "poster": "posters/20-prod-operations.jpg"
+          "poster": "posters/20-prod-operations.jpg",
+          "published": "2026-11-26T18:23:16+01:00"
         }
       ],
       "full": {

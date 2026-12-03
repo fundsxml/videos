@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://fundsxml.github.io/videos/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/01-biz-why.jpg</video:thumbnail_loc>
+      <video:title>Why fund data needs a standard</video:title>
+      <video:description>Why the fund industry needs a common data format: how fund data travels between asset managers, administrators, custodians, distributors, insurers, data vendors and regulators; what goes wrong without a standard; how regulation drives the need for structured data; and how FundsXML, an open standard made by the fund industry, answers it.</video:description>
+      <video:content_loc>https://fundsxml.github.io/videos/en/01-biz-why.mp4</video:content_loc>
+      <video:duration>384</video:duration>
+      <video:publication_date>2026-11-24T15:49:14+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/02-biz-content.jpg</video:thumbnail_loc>
+      <video:title>What a FundsXML delivery contains</video:title>
+      <video:description>What a FundsXML delivery carries, in business terms: fund and share class master data, net asset values and prices, portfolios and holdings, transactions and distributions, documents, country modules and regulatory data. Why static and dynamic data are kept apart, typical kinds of deliveries, and a look into a real file.</video:description>
+      <video:content_loc>https://fundsxml.github.io/videos/en/02-biz-content.mp4</video:content_loc>
+      <video:duration>347</video:duration>
+      <video:publication_date>2026-11-24T15:49:14+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/03-biz-regulatory.jpg</video:thumbnail_loc>
+      <video:title>Regulatory reporting with FundsXML</video:title>
+      <video:description>How FundsXML carries the European regulatory templates: why regulation needs structured fund data, the roles of FinDatEx and FundsXML, the templates EMT (MiFID II), EPT (PRIIPs), EET (SFDR and ESG), TPT (Solvency II look-through) and EFT (feedback from distributors), who sends what to whom, template versions, national reporting and the European Single Access Point.</video:description>
+      <video:content_loc>https://fundsxml.github.io/videos/en/03-biz-regulatory.mp4</video:content_loc>
+      <video:duration>471</video:duration>
+      <video:publication_date>2026-11-24T15:49:14+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/04-biz-quality.jpg</video:thumbnail_loc>
+      <video:title>Trust in the data: quality and control</video:title>
+      <video:description>How the quality of fund data is secured with FundsXML: why a valid file is not yet correct data, the three levels readable, valid and plausible, what the schema checks and what business rules check, check digits of identifiers, checks on both sides, corrections and versions, and a data-quality report in FreeXmlToolkit.</video:description>
+      <video:content_loc>https://fundsxml.github.io/videos/en/04-biz-quality.mp4</video:content_loc>
+      <video:duration>302</video:duration>
+      <video:publication_date>2026-11-24T15:49:14+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/05-biz-project.jpg</video:thumbnail_loc>
+      <video:title>Introducing FundsXML: a project from A to Z</video:title>
+      <video:description>How a FundsXML project runs, from the first idea to daily operation: scope, mapping, prototype and pilot, testing, go-live and operations; the roles involved, typical pitfalls, what is available free of charge, how versions and the standard evolve, and how to take part.</video:description>
+      <video:content_loc>https://fundsxml.github.io/videos/en/05-biz-project.mp4</video:content_loc>
+      <video:duration>425</video:duration>
+      <video:publication_date>2026-11-24T15:49:14+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/06-biz-participate.jpg</video:thumbnail_loc>
+      <video:title>Taking part in FundsXML</video:title>
+      <video:description>How FundsXML evolves and how to take part: who decides about the standard, the FundsXML Standards Committee and the three working groups (Content &amp; Technique, Promotion, Documentation), associate and full membership, contributing on GitHub, the path of a change request from proposal to a new version, small and large changes, and what makes a good change request.</video:description>
+      <video:content_loc>https://fundsxml.github.io/videos/en/06-biz-participate.mp4</video:content_loc>
+      <video:duration>330</video:duration>
+      <video:publication_date>2026-11-26T18:23:16+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/07-dev-setup.jpg</video:thumbnail_loc>
+      <video:title>Set up FreeXmlToolkit for FundsXML</video:title>
+      <video:description>Set up a free working environment for FundsXML: turn on the FundsXML extension of FreeXmlToolkit, choose the schema version, get to know the FundsXML panel and its tools, read the schema's documentation of any element, open the schema itself, and start from an official example file. Also: why FundsXML needs an XSD 1.1 validator, and the two forms in which the schema is published. With an overview of other tools: command line validators, IDEs and the online documentation.</video:description>
+      <video:content_loc>https://fundsxml.github.io/videos/en/07-dev-setup.mp4</video:content_loc>
+      <video:duration>228</video:duration>
+      <video:publication_date>2026-11-26T19:14:58+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/08-dev-anatomy.jpg</video:thumbnail_loc>
+      <video:title>Anatomy of a delivery: structure and ControlData</video:title>
+      <video:description>How a FundsXML document is built: the root element FundsXML4, its main blocks (ControlData, Funds, AssetMasterData, Documents, RegulatoryReportings, CountrySpecificData), and ControlData in detail: document ID, timestamps, schema version, content date, data supplier, and the data operations INITIAL, AMEND and DELETE with related document IDs. With common pitfalls. Includes turning a delivery into a correction in FreeXmlToolkit.</video:description>
+      <video:content_loc>https://fundsxml.github.io/videos/en/08-dev-anatomy.mp4</video:content_loc>
+      <video:duration>253</video:duration>
+      <video:publication_date>2026-11-26T19:14:58+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/09-dev-funds.jpg</video:thumbnail_loc>
+      <video:title>Funds, share classes and NAV</video:title>
+      <video:description>The fund part of a FundsXML document: fund identifiers and names, SingleFundFlag with single funds and umbrellas, FundStaticData and FundDynamicData, the total net asset value, share classes with prices, shares outstanding and amounts in several currencies (AmountType with ccy), action codes, and checking ISIN and LEI check digits in FreeXmlToolkit.</video:description>
+      <video:content_loc>https://fundsxml.github.io/videos/en/09-dev-funds.mp4</video:content_loc>
+      <video:duration>377</video:duration>
+      <video:publication_date>2026-11-26T19:14:58+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/10-dev-portfolio.jpg</video:thumbnail_loc>
+      <video:title>Portfolios and asset master data</video:title>
+      <video:description>The portfolio part of a FundsXML document: positions with their value and weight, the instrument-specific block (equities, bonds, fund units, options, FX forwards, cash), the link from a position to its asset in AssetMasterData through UniqueID (xs:ID and xs:IDREF), a broken link found by the schema, portfolio breakdowns, and how fund-of-fund look-through is modelled.</video:description>
+      <video:content_loc>https://fundsxml.github.io/videos/en/10-dev-portfolio.mp4</video:content_loc>
+      <video:duration>322</video:duration>
+      <video:publication_date>2026-11-26T19:14:58+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/11-dev-transactions.jpg</video:thumbnail_loc>
+      <video:title>Transactions and investor flows</video:title>
+      <video:description>How FundsXML records what moved in a fund: subscriptions and redemptions of investors (Flows on the share class), distributions (Distributions), income from the portfolio (Earnings) and the portfolio's own trades (Transactions), with reporting periods, dates, amounts in several currencies and the links to the assets. Also: how switches are reported, and what the core schema leaves to other standards.</video:description>
+      <video:content_loc>https://fundsxml.github.io/videos/en/11-dev-transactions.mp4</video:content_loc>
+      <video:duration>224</video:duration>
+      <video:publication_date>2026-11-26T19:14:58+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/12-dev-regulatory.jpg</video:thumbnail_loc>
+      <video:title>Regulatory templates in XML</video:title>
+      <video:description>How the FinDatEx templates sit in a FundsXML file: RegulatoryReportings with DirectReporting and IndirectReporting, an EMT V4.2 block (data set information, general information, target market, ex-ante costs) and a TPT V7 block for Solvency II (portfolio data, positions with CIC codes and valuations), template versions as their own elements, and how country-specific data and custom attributes extend the standard.</video:description>
+      <video:content_loc>https://fundsxml.github.io/videos/en/12-dev-regulatory.mp4</video:content_loc>
+      <video:duration>282</video:duration>
+      <video:publication_date>2026-11-26T19:14:58+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/13-dev-documents.jpg</video:thumbnail_loc>
+      <video:title>Documents: link, embed, extract</video:title>
+      <video:description>How FundsXML carries documents such as prospectuses, PRIIPs KIDs and factsheets: the Documents block, document types, languages and countries, the assignment to funds and share classes, format, signature and dates, delivery as a link or embedded as base64, replacing and restricted documents, and the Documents tool of FreeXmlToolkit to save embedded documents and embed new ones.</video:description>
+      <video:content_loc>https://fundsxml.github.io/videos/en/13-dev-documents.mp4</video:content_loc>
+      <video:duration>477</video:duration>
+      <video:publication_date>2026-11-26T18:23:16+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/14-dev-validate.jpg</video:thumbnail_loc>
+      <video:title>Validate and check data quality</video:title>
+      <video:description>Validate a FundsXML delivery in two stages: against the XSD 1.1 schema, reading and fixing its error messages, and against business rules with the FundsXML data-quality checks of FreeXmlToolkit. With the data-quality report, a catalogue of typical schema errors, Schematron rules, and validation on the command line and in build pipelines.</video:description>
+      <video:content_loc>https://fundsxml.github.io/videos/en/14-dev-validate.mp4</video:content_loc>
+      <video:duration>303</video:duration>
+      <video:publication_date>2026-11-26T19:14:58+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/15-dev-query.jpg</video:thumbnail_loc>
+      <video:title>Query, transform and integrate</video:title>
+      <video:description>Work with the data in a FundsXML file: XPath paths without a namespace, the ready-made FundsXML queries in the Query Console of FreeXmlToolkit (the ten largest positions as a table), an XSLT stylesheet that turns the positions into CSV, a large file read as a stream in Python with lxml (half a million positions with flat memory, from the FundsXML examples), classes generated from the schema, and the way on to a database.</video:description>
+      <video:content_loc>https://fundsxml.github.io/videos/en/15-dev-query.mp4</video:content_loc>
+      <video:duration>253</video:duration>
+      <video:publication_date>2026-11-26T19:14:58+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/16-prod-architecture.jpg</video:thumbnail_loc>
+      <video:title>A FundsXML delivery chain</video:title>
+      <video:description>How FundsXML runs in production: who sends what to whom, the whole delivery chain on one page (sources, central database, generator, validation, SFTP, API and portals), the chains of sender and receiver, security, rhythms and schema versions, the five building blocks of a production setup, roles, build or buy, two environments, document IDs, and the complete example used in this series, which can be downloaded.</video:description>
+      <video:content_loc>https://fundsxml.github.io/videos/en/16-prod-architecture.mp4</video:content_loc>
+      <video:duration>439</video:duration>
+      <video:publication_date>2026-11-26T18:23:16+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/17-prod-database-model.jpg</video:thumbnail_loc>
+      <video:title>FundsXML in a database</video:title>
+      <video:description>How FundsXML data is stored in a database, with the complete PostgreSQL example of the FundsXML examples repository: the XML column and shredded tables, layers, a table model in which everything that repeats is a row (several funds per file, umbrellas and subfunds, several NAVs per day and currency, portfolios and positions, look-through), keys and assets without an ISIN, amounts and currencies, code lists, dates, transactions in four places, documents, regulatory templates, history and corrections, views, quality, access and performance. All files can be downloaded.</video:description>
+      <video:content_loc>https://fundsxml.github.io/videos/en/17-prod-database-model.mp4</video:content_loc>
+      <video:duration>716</video:duration>
+      <video:publication_date>2026-11-26T18:23:16+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/18-prod-loading.jpg</video:thumbnail_loc>
+      <video:title>Loading FundsXML files</video:title>
+      <video:description>How FundsXML files get into a database safely, with the loader of the complete PostgreSQL example: the steps of a robust loader, a landing folder, cheap checks first, triggers, validation and schema versions, idempotency through the UniqueDocumentID, full and delta deliveries, streaming large files with one handler per repeating element, funds and subfunds, the order of assets and positions, asset keys, transactions, documents and regulatory templates, business rules, speed, six deliveries and four broken files at work, corrections and deletions, reconciliation, code checks, error reports, tests and release. All files can be downloaded.</video:description>
+      <video:content_loc>https://fundsxml.github.io/videos/en/18-prod-loading.mp4</video:content_loc>
+      <video:duration>681</video:duration>
+      <video:publication_date>2026-11-26T18:23:16+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/19-prod-generating.jpg</video:thumbnail_loc>
+      <video:title>Generating FundsXML</video:title>
+      <video:description>How to produce FundsXML from a database, with the generator of the complete PostgreSQL example: start with the target file, a mapping table, a partner register that says which data goes to whom, templates, XSLT or generated code, ControlData, writing share classes, several funds and dates in one file, element order, empty elements and formats, validation in FreeXmlToolkit, corrections, large deliveries, several schema versions, partner configuration, time windows, golden files, CI and the round trip, handing over, resends and documentation. All files can be downloaded.</video:description>
+      <video:content_loc>https://fundsxml.github.io/videos/en/19-prod-generating.mp4</video:content_loc>
+      <video:duration>615</video:duration>
+      <video:publication_date>2026-11-26T18:23:16+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/20-prod-operations.jpg</video:thumbnail_loc>
+      <video:title>Running FundsXML in daily operations</video:title>
+      <video:description>What daily operation of a FundsXML chain needs: a day in operations, monitoring and a delivery overview, duty and runbooks, error classes and incident handling with an example, reconciliation, feedback, agreements with partners, onboarding, changes in the partner landscape, security, schema upgrades, the archive, metrics, people, reporting, typical first-year issues, a checklist, and staying involved in the standard.</video:description>
+      <video:content_loc>https://fundsxml.github.io/videos/en/20-prod-operations.mp4</video:content_loc>
+      <video:duration>469</video:duration>
+      <video:publication_date>2026-11-26T18:23:16+01:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+</urlset>
