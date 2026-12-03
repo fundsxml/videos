@@ -1,4 +1,4 @@
-# FundsXML training videos
+# FundsXML Insights – Video Series
 
 Three video series about [FundsXML](https://www.fundsxml.org), the open standard for fund data exchange:
 
