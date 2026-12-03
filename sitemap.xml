@@ -201,7 +201,7 @@
       <video:title>FundsXML in a database</video:title>
       <video:description>How FundsXML data is stored in a database, with the complete PostgreSQL example of the FundsXML examples repository: the XML column and shredded tables, layers, a table model in which everything that repeats is a row (several funds per file, umbrellas and subfunds, several NAVs per day and currency, portfolios and positions, look-through), keys and assets without an ISIN, amounts and currencies, code lists, dates, transactions in four places, documents, regulatory templates, history and corrections, views, quality, access and performance. All files can be downloaded.</video:description>
       <video:content_loc>https://fundsxml.github.io/videos/en/17-prod-database-model.mp4</video:content_loc>
-      <video:duration>716</video:duration>
+      <video:duration>715</video:duration>
       <video:publication_date>2026-11-26T18:23:16+01:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
@@ -225,7 +225,7 @@
       <video:title>Generating FundsXML</video:title>
       <video:description>How to produce FundsXML from a database, with the generator of the complete PostgreSQL example: start with the target file, a mapping table, a partner register that says which data goes to whom, templates, XSLT or generated code, ControlData, writing share classes, several funds and dates in one file, element order, empty elements and formats, validation in FreeXmlToolkit, corrections, large deliveries, several schema versions, partner configuration, time windows, golden files, CI and the round trip, handing over, resends and documentation. All files can be downloaded.</video:description>
       <video:content_loc>https://fundsxml.github.io/videos/en/19-prod-generating.mp4</video:content_loc>
-      <video:duration>615</video:duration>
+      <video:duration>614</video:duration>
       <video:publication_date>2026-11-26T18:23:16+01:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>

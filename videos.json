@@ -705,7 +705,7 @@
           "title": "FundsXML in a database",
           "audience": "engineering",
           "description": "How FundsXML data is stored in a database, with the complete PostgreSQL example of the FundsXML examples repository: the XML column and shredded tables, layers, a table model in which everything that repeats is a row (several funds per file, umbrellas and subfunds, several NAVs per day and currency, portfolios and positions, look-through), keys and assets without an ISIN, amounts and currencies, code lists, dates, transactions in four places, documents, regulatory templates, history and corrections, views, quality, access and performance. All files can be downloaded.",
-          "duration": 715.7,
+          "duration": 715.4,
           "chapters": [
             {
               "t": 0,
@@ -740,7 +740,7 @@
               "title": "History and corrections"
             },
             {
-              "t": 674,
+              "t": 673,
               "title": "Download"
             }
           ],
@@ -756,7 +756,7 @@
           "title": "Loading FundsXML files",
           "audience": "engineering",
           "description": "How FundsXML files get into a database safely, with the loader of the complete PostgreSQL example: the steps of a robust loader, a landing folder, cheap checks first, triggers, validation and schema versions, idempotency through the UniqueDocumentID, full and delta deliveries, streaming large files with one handler per repeating element, funds and subfunds, the order of assets and positions, asset keys, transactions, documents and regulatory templates, business rules, speed, six deliveries and four broken files at work, corrections and deletions, reconciliation, code checks, error reports, tests and release. All files can be downloaded.",
-          "duration": 681.4,
+          "duration": 680.7,
           "chapters": [
             {
               "t": 0,
@@ -783,15 +783,15 @@
               "title": "Transactions, documents, templates"
             },
             {
-              "t": 419,
+              "t": 418,
               "title": "The loader at work"
             },
             {
-              "t": 522,
+              "t": 521,
               "title": "Reconcile"
             },
             {
-              "t": 640,
+              "t": 639,
               "title": "Download"
             }
           ],
@@ -807,7 +807,7 @@
           "title": "Generating FundsXML",
           "audience": "engineering",
           "description": "How to produce FundsXML from a database, with the generator of the complete PostgreSQL example: start with the target file, a mapping table, a partner register that says which data goes to whom, templates, XSLT or generated code, ControlData, writing share classes, several funds and dates in one file, element order, empty elements and formats, validation in FreeXmlToolkit, corrections, large deliveries, several schema versions, partner configuration, time windows, golden files, CI and the round trip, handing over, resends and documentation. All files can be downloaded.",
-          "duration": 614.9,
+          "duration": 614.4,
           "chapters": [
             {
               "t": 0,
@@ -846,7 +846,7 @@
               "title": "Tests"
             },
             {
-              "t": 511,
+              "t": 510,
               "title": "Handing over"
             },
             {

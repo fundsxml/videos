@@ -69,441 +69,441 @@ And the reporting layer offers views for the people and systems that use the dat
 Each layer has one job, and errors stay in the layer where they occur.
 
 18
-00:01:38.165 --> 00:01:40.170
+00:01:38.165 --> 00:01:40.213
 For daily work, tables are better.
 
 19
-00:01:40.220 --> 00:01:43.373
+00:01:40.263 --> 00:01:43.484
 Here is the core of the example's model as a diagram.
 
 20
-00:01:43.423 --> 00:01:45.488
+00:01:43.534 --> 00:01:45.644
 Every delivery is registered first.
 
 21
-00:01:45.538 --> 00:01:52.861
+00:01:45.694 --> 00:01:53.173
 A fund can point to its umbrella, share classes point to their fund, and prices and net asset values to their share class.
 
 22
-00:01:52.911 --> 00:01:59.630
+00:01:53.223 --> 00:02:00.085
 A portfolio belongs to a fund and a date, its positions point to the assets, and each asset has its identifiers.
 
 23
-00:01:59.680 --> 00:02:07.305
+00:02:00.135 --> 00:02:07.305
 Around this core come the transactions, the documents and the regulatory templates: 23 tables in all, in eight files.
 
 24
-00:02:08.655 --> 00:02:10.416
+00:02:08.655 --> 00:02:10.430
 Here is the table definition.
 
 25
-00:02:10.466 --> 00:02:21.410
+00:02:10.480 --> 00:02:21.378
 The columns follow the FundsXML elements, so that the mapping stays easy to read: the fund has its LEI, its name, its currency and, for a subfund, the umbrella it belongs to.
 
 26
-00:02:21.460 --> 00:02:24.221
+00:02:21.428 --> 00:02:24.021
 The share class has its ISIN and the fund.
 
 27
-00:02:24.271 --> 00:02:31.030
+00:02:24.071 --> 00:02:30.879
 A price row has the share class, the date, the nature of the price, the value, and the delivery it came from.
 
 28
-00:02:32.380 --> 00:02:38.463
+00:02:32.229 --> 00:02:38.312
 The most important rule of the model: everything that can repeat in a file is a row, never a column.
 
 29
-00:02:38.513 --> 00:02:40.364
+00:02:38.362 --> 00:02:40.213
 A file can carry several funds.
 
 30
-00:02:40.414 --> 00:02:42.388
+00:02:40.263 --> 00:02:42.237
 A fund has several share classes.
 
 31
-00:02:42.438 --> 00:02:48.031
+00:02:42.287 --> 00:02:47.880
 A share class has prices for many dates, and on one date an estimated and an official price.
 
 32
-00:02:48.081 --> 00:02:50.362
+00:02:47.930 --> 00:02:50.211
 Net assets come in several currencies.
 
 33
-00:02:50.412 --> 00:02:54.655
+00:02:50.261 --> 00:02:54.504
 A fund has portfolios for many dates, each with hundreds of positions.
 
 34
-00:02:54.705 --> 00:03:00.972
+00:02:54.554 --> 00:03:00.821
 Whoever puts a second date or a second currency into columns rebuilds the table with the next delivery.
 
 35
-00:03:02.322 --> 00:03:04.801
+00:03:02.171 --> 00:03:05.029
 Here is what the example deliveries bring.
 
 36
-00:03:04.851 --> 00:03:12.087
+00:03:05.079 --> 00:03:13.408
 The month-end file holds four funds: an umbrella with two subfunds, and two single funds, so five rows in the fund table.
 
 37
-00:03:12.137 --> 00:03:19.673
+00:03:13.458 --> 00:03:18.809
 Together that is 24 valuation days, 264 prices and 522 positions, in one file.
 
 38
-00:03:19.723 --> 00:03:24.430
+00:03:18.859 --> 00:03:24.279
 The daily file brings three days, each with an estimated and an official value.
 
 39
-00:03:25.780 --> 00:03:28.008
+00:03:25.629 --> 00:03:27.857
 One share class on one day shows why.
 
 40
-00:03:28.058 --> 00:03:39.522
+00:03:27.907 --> 00:03:39.371
 The franc class of the multi-asset fund reports its net assets as an estimate and as the official value, each in francs and in euros, flagged as share-class currency and as fund currency.
 
 41
-00:03:39.572 --> 00:03:41.739
+00:03:39.421 --> 00:03:41.588
 Four rows, one day, one share class.
 
 42
-00:03:41.789 --> 00:03:45.310
+00:03:41.638 --> 00:03:45.159
 A table with one value column per day could not hold them.
 
 43
-00:03:46.660 --> 00:03:49.227
+00:03:46.509 --> 00:03:49.076
 Here is one position on its way into a table.
 
 44
-00:03:49.277 --> 00:03:55.739
+00:03:49.126 --> 00:03:55.588
 At the top, in the file: the sender's reference to the asset, the total value with its currency, and the weight.
 
 45
-00:03:55.789 --> 00:04:05.507
+00:03:55.638 --> 00:04:05.356
 Below, the row: the asset is now the key of the database; the value keeps its currency; the row knows its portfolio, and through it the fund, the date and the delivery.
 
 46
-00:04:05.557 --> 00:04:11.554
+00:04:05.406 --> 00:04:11.403
 And it keeps its number in the file, so that a generator can write the positions back in the same order.
 
 47
-00:04:12.904 --> 00:04:15.655
+00:04:12.753 --> 00:04:15.504
 In the database, psql shows what became of it.
 
 48
-00:04:15.705 --> 00:04:25.945
+00:04:15.554 --> 00:04:25.794
 The position table has a primary key of portfolio, look-through flag and position number, an index on the asset, and two foreign keys: to its portfolio and to its asset.
 
 49
-00:04:25.995 --> 00:04:29.172
+00:04:25.844 --> 00:04:29.021
 The details column keeps the position's complete XML.
 
 50
-00:04:29.222 --> 00:04:34.956
+00:04:29.071 --> 00:04:34.805
 And a policy for row-level security, which you see later in this film, decides who may read it.
 
 51
-00:04:36.306 --> 00:04:40.986
+00:04:36.155 --> 00:04:41.002
 A fund of funds can also deliver what its target funds hold: the look-through.
 
 52
-00:04:41.036 --> 00:04:46.988
+00:04:41.052 --> 00:04:47.218
 These positions have the same shape as the fund's own, so they go into the same table, with a flag.
 
 53
-00:04:47.038 --> 00:04:49.293
+00:04:47.268 --> 00:04:48.914
 The example has 73 of them.
 
 54
-00:04:49.343 --> 00:04:55.720
+00:04:48.964 --> 00:04:55.569
 The flag matters: the reconciliation counts only the fund's own positions, never the look-through as well.
 
 55
-00:04:57.070 --> 00:04:59.987
+00:04:56.919 --> 00:04:59.836
 One structural point: single funds and umbrellas.
 
 56
-00:05:00.037 --> 00:05:08.100
+00:04:59.886 --> 00:05:07.949
 FundsXML says with the single fund flag whether a fund has share classes directly, or subfunds that each have their own share classes.
 
 57
-00:05:08.150 --> 00:05:12.459
+00:05:07.999 --> 00:05:12.308
 In the database, one fund table with a parent column handles both cases.
 
 58
-00:05:12.509 --> 00:05:21.420
+00:05:12.358 --> 00:05:21.269
 In the example, the umbrella and its two subfunds are three rows of the same table, and queries do not need to know which kind of fund they look at.
 
 59
-00:05:22.770 --> 00:05:24.191
+00:05:22.619 --> 00:05:24.040
 One trap concerns keys.
 
 60
-00:05:24.241 --> 00:05:27.580
+00:05:24.090 --> 00:05:27.429
 A position points to its asset through the Unique ID.
 
 61
-00:05:27.630 --> 00:05:34.102
+00:05:27.479 --> 00:05:33.951
 But that ID is only valid inside one file: the next delivery may use the same ID for another security.
 
 62
-00:05:34.152 --> 00:05:44.077
+00:05:34.001 --> 00:05:43.926
 So the database needs its own keys, based on the ISIN, the LEI or the sender's own codes, and the link between position and asset is resolved while loading.
 
 63
-00:05:45.427 --> 00:05:47.441
+00:05:45.276 --> 00:05:47.245
 And not every asset has an ISIN.
 
 64
-00:05:47.491 --> 00:05:55.817
+00:05:47.295 --> 00:05:54.689
 Cash accounts, over-the-counter derivatives and currency forwards usually have none; in the example, 45 of 430 assets.
 
 65
-00:05:55.867 --> 00:06:01.067
+00:05:54.739 --> 00:06:00.304
 For them, build a key from the sender, the type of asset and the sender's own identifier.
 
 66
-00:06:01.117 --> 00:06:07.024
+00:06:00.354 --> 00:06:06.676
 Keep all identifiers of an asset in a table of their own, so that any of them can be used to find it.
 
 67
-00:06:08.374 --> 00:06:11.446
+00:06:08.026 --> 00:06:11.098
 Amounts are the next trap, as the franc class showed.
 
 68
-00:06:11.496 --> 00:06:19.105
+00:06:11.148 --> 00:06:18.757
 In FundsXML, one amount can be given in several currencies at once, with flags for the fund currency and the share-class currency.
 
 69
-00:06:19.155 --> 00:06:25.527
+00:06:18.807 --> 00:06:25.179
 So the database stores the currency with every amount, keeps the flags, and writes several rows where needed.
 
 70
-00:06:25.577 --> 00:06:30.122
+00:06:25.229 --> 00:06:29.774
 A bare number without its currency is the most common source of wrong reports.
 
 71
-00:06:31.472 --> 00:06:38.242
+00:06:31.124 --> 00:06:37.894
 Many FundsXML elements use fixed lists of codes: document types, price natures, data operations and many more.
 
 72
-00:06:38.292 --> 00:06:44.008
+00:06:37.944 --> 00:06:43.660
 Store them in lookup tables, filled from the schema, and refresh them with every new version.
 
 73
-00:06:44.058 --> 00:06:51.882
+00:06:43.710 --> 00:06:51.534
 In the example, a small script reads the lists from the schema file and writes them into a code list table, per schema version.
 
 74
-00:06:51.932 --> 00:06:56.842
+00:06:51.584 --> 00:06:56.494
 Then the database can check incoming codes, and reports can show readable names.
 
 75
-00:06:58.192 --> 00:06:59.433
+00:06:57.844 --> 00:06:59.085
 Dates need care too.
 
 76
-00:06:59.483 --> 00:07:05.955
+00:06:59.135 --> 00:07:05.607
 A file has a content date, the day its data is valid for, and a generation time, when it was written.
 
 77
-00:07:06.005 --> 00:07:08.797
+00:07:05.657 --> 00:07:08.449
 A price has its own date, the valuation day.
 
 78
-00:07:08.847 --> 00:07:14.092
+00:07:08.499 --> 00:07:13.744
 These can all differ: a file generated on Monday morning carries prices of Friday.
 
 79
-00:07:14.142 --> 00:07:18.289
+00:07:13.794 --> 00:07:17.941
 Store all of them, and decide clearly which one your reports use.
 
 80
-00:07:19.639 --> 00:07:24.175
+00:07:19.291 --> 00:07:24.099
 Transactions live in four places in FundsXML, and the model keeps them apart.
 
 81
-00:07:24.225 --> 00:07:28.285
+00:07:24.149 --> 00:07:28.453
 Subscriptions, redemptions and distributions belong to a share class.
 
 82
-00:07:28.335 --> 00:07:32.514
+00:07:28.503 --> 00:07:32.932
 The fund's own trades and its income belong to the portfolio of a date.
 
 83
-00:07:32.564 --> 00:07:40.615
+00:07:32.982 --> 00:07:39.557
 The month-end file of the example brings 67 flows, three distributions, 209 trades and 68 income records.
 
 84
-00:07:40.665 --> 00:07:43.653
+00:07:39.607 --> 00:07:42.775
 Trades keep their complete XML next to the columns.
 
 85
-00:07:43.703 --> 00:07:52.587
+00:07:42.825 --> 00:07:52.239
 And the diagram shows where documents and templates attach: documents through a target table to funds and share classes, templates to the share class.
 
 86
-00:07:53.937 --> 00:07:56.013
+00:07:53.589 --> 00:07:55.665
 Documents get a table of their own.
 
 87
-00:07:56.063 --> 00:08:06.641
+00:07:55.715 --> 00:08:06.293
 A document is either a link, then the table keeps the address, or it is embedded, then the table keeps the decoded file itself, with its size and a hash to recognise it again.
 
 88
-00:08:06.691 --> 00:08:16.297
+00:08:06.343 --> 00:08:15.949
 A second table says which funds and share classes a document belongs to; one key information document can apply to several share classes, in several languages.
 
 89
-00:08:16.347 --> 00:08:19.516
+00:08:15.999 --> 00:08:19.168
 A function returns the documents in force on any day.
 
 90
-00:08:20.866 --> 00:08:27.429
+00:08:20.518 --> 00:08:27.196
 Regulatory templates are a world of their own: hundreds of fields each, and a new version every few years.
 
 91
-00:08:27.479 --> 00:08:42.526
+00:08:27.246 --> 00:08:42.111
 The example keeps every template record in one table: the template, its version, the share class, the record as XML, and the few fields it reports on as columns, such as the ongoing costs of the EMT or the SFDR product type of the EET.
 
 92
-00:08:42.576 --> 00:08:46.331
+00:08:42.161 --> 00:08:45.983
 Avoid one column per field and version; it ends in confusion.
 
 93
-00:08:47.681 --> 00:08:49.981
+00:08:47.333 --> 00:08:49.633
 Data changes, and corrections arrive.
 
 94
-00:08:50.031 --> 00:08:58.046
+00:08:49.683 --> 00:08:57.698
 So every row remembers where it came from: the delivery, its document ID, and the content date, the date the data is valid for.
 
 95
-00:08:58.096 --> 00:09:04.396
+00:08:57.748 --> 00:09:04.048
 A delivery with the data operation amend replaces the values of an earlier one; delete removes them.
 
 96
-00:09:04.446 --> 00:09:08.651
+00:09:04.098 --> 00:09:08.303
 The original rows are not overwritten, they are marked as replaced.
 
 97
-00:09:10.001 --> 00:09:20.975
+00:09:09.653 --> 00:09:20.627
 This makes questions like these simple: what was the net asset value of the franc class on the fourth of November, as known today, and as known on the morning of the sixth, before the correction arrived?
 
 98
-00:09:21.025 --> 00:09:22.767
+00:09:20.677 --> 00:09:22.419
 The correction changed one value.
 
 99
-00:09:22.817 --> 00:09:26.840
+00:09:22.469 --> 00:09:26.492
 Both versions are in the table, and the query picks the one that was valid.
 
 100
-00:09:28.190 --> 00:09:31.163
+00:09:27.842 --> 00:09:30.815
 Users should not have to know how the history works.
 
 101
-00:09:31.213 --> 00:09:38.371
+00:09:30.865 --> 00:09:38.023
 Offer views for each use: the current prices, the current net assets, the latest portfolio per fund, the documents in force.
 
 102
-00:09:38.421 --> 00:09:43.603
+00:09:38.073 --> 00:09:43.255
 The views hide the logic of deliveries and replaced rows, and give consumers stable names.
 
 103
-00:09:43.653 --> 00:09:48.719
+00:09:43.305 --> 00:09:48.371
 Then you can change the tables underneath without breaking every report that reads them.
 
 104
-00:09:50.069 --> 00:09:52.703
+00:09:49.721 --> 00:09:52.355
 Store the quality of the data with the data.
 
 105
-00:09:52.753 --> 00:09:56.119
+00:09:52.405 --> 00:09:55.771
 Each delivery has a status: loaded, checked or released.
 
 106
-00:09:56.169 --> 00:10:01.974
+00:09:55.821 --> 00:10:01.626
 The findings of the checks are stored with it: the rule, the place in the file, the value found.
 
 107
-00:10:02.024 --> 00:10:06.366
+00:10:01.676 --> 00:10:06.018
 A function releases a checked delivery and records who did it, and when.
 
 108
-00:10:06.416 --> 00:10:11.246
+00:10:06.068 --> 00:10:10.898
 The views show released data only, and anyone can see why a value was held back.
 
 109
-00:10:12.596 --> 00:10:14.249
+00:10:12.248 --> 00:10:13.901
 Portfolios are confidential.
 
 110
-00:10:14.299 --> 00:10:21.670
+00:10:13.951 --> 00:10:21.322
 A data vendor or an insurer may hold the portfolios of many clients in one database, and each client may only see its own.
 
 111
-00:10:21.720 --> 00:10:26.962
+00:10:21.372 --> 00:10:26.614
 So separate the roles of loading, releasing and reading, and control access per client.
 
 112
-00:10:27.012 --> 00:10:34.565
+00:10:26.664 --> 00:10:34.217
 The example does it with row-level security: a reader for the insurer sees the one fund its client may see, and nothing else.
 
 113
-00:10:35.915 --> 00:10:37.711
+00:10:35.567 --> 00:10:37.363
 A few words on performance.
 
 114
-00:10:37.761 --> 00:10:41.335
+00:10:37.413 --> 00:10:40.987
 Positions grow fastest: thousands per fund and month.
 
 115
-00:10:41.385 --> 00:10:45.232
+00:10:41.037 --> 00:10:44.884
 Index the columns you search by: ISIN, date and delivery.
 
 116
-00:10:45.282 --> 00:10:47.420
+00:10:44.934 --> 00:10:47.072
 Partition large tables by month.
 
 117
-00:10:47.470 --> 00:10:50.087
+00:10:47.122 --> 00:10:49.739
 And load in bulk instead of row by row.
 
 118
-00:10:50.137 --> 00:10:56.719
+00:10:49.789 --> 00:10:56.371
 With these measures, ordinary databases handle many years of FundsXML deliveries without trouble.
 
 119
-00:10:58.069 --> 00:11:01.617
+00:10:57.721 --> 00:11:01.269
 A last piece of advice: do not model the whole schema at once.
 
 120
-00:11:01.667 --> 00:11:07.943
+00:11:01.319 --> 00:11:07.595
 Start with the data you really use, keep the original file next to it, and add tables when new needs come up.
 
 121
-00:11:07.993 --> 00:11:12.702
+00:11:07.645 --> 00:11:12.354
 The schema has thousands of elements, and most companies use a small part of them.
 
 122
-00:11:14.052 --> 00:11:25.639
+00:11:13.704 --> 00:11:25.291
 Everything you saw in this film is in the complete example: the table definitions, the views and the access rules, the code lists, the sample deliveries, the loader and the generator.
 
 123
-00:11:25.689 --> 00:11:33.397
+00:11:25.341 --> 00:11:33.049
 You find it in the FundsXML examples repository on GitHub, in the folder PostgreSQL end to end, also as a single zip file.
 
 124
-00:11:33.447 --> 00:11:38.611
+00:11:33.099 --> 00:11:38.263
 One script builds the database, loads the files and runs every query of this film.
 
 125
-00:11:39.961 --> 00:11:48.066
+00:11:39.613 --> 00:11:47.718
 That was FundsXML in a database: documents and tables, everything that repeats as rows, keys, amounts and codes, and history.
 
 126
-00:11:48.116 --> 00:11:52.372
+00:11:47.768 --> 00:11:52.024
 In the next film, you load the example deliveries into this model.
 
 127
-00:11:52.422 --> 00:11:53.677
+00:11:52.074 --> 00:11:53.329
 Thanks for watching.

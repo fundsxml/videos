@@ -93,19 +93,19 @@ The best of both: load as soon as a file arrives, and raise an alarm when a file
 Then a late delivery is noticed in the morning, not at noon, when someone asks for the data.
 
 24
-00:01:41.452 --> 00:01:43.175
+00:01:41.452 --> 00:01:43.252
 Validate first, load later.
 
 25
-00:01:43.225 --> 00:01:50.462
+00:01:43.302 --> 00:01:50.855
 A file that fails the schema is not loaded at all, not even partly, because half a delivery is worse than none.
 
 26
-00:01:50.512 --> 00:01:54.598
+00:01:50.905 --> 00:01:55.171
 The error report is kept with the file, and the sender is told.
 
 27
-00:01:54.648 --> 00:02:00.309
+00:01:55.221 --> 00:02:00.309
 Remember that FundsXML needs an XSD 1.1 validator, such as Saxon or Xerces.
 
 28
@@ -241,313 +241,313 @@ A share class arrives with all its prices, net assets, flows and distributions, 
 The month-end file of the example, with five funds and more than a thousand records, goes through in one pass.
 
 61
-00:04:42.651 --> 00:04:43.476
+00:04:42.651 --> 00:04:43.456
 Then the keys.
 
 62
-00:04:43.526 --> 00:04:51.350
+00:04:43.506 --> 00:04:50.967
 For each asset, the loader looks for it by its ISIN, or by the key built from sender, type and the sender's own identifier.
 
 63
-00:04:51.400 --> 00:04:53.350
+00:04:51.017 --> 00:04:52.921
 If it is unknown, it creates it.
 
 64
-00:04:53.400 --> 00:04:57.412
+00:04:52.971 --> 00:04:56.890
 If it is known, it updates its master data with the newer values.
 
 65
-00:04:57.462 --> 00:05:04.536
+00:04:56.940 --> 00:05:03.851
 New assets are counted in the log, because a sudden flood of new assets often points to a problem in the delivery.
 
 66
-00:05:05.886 --> 00:05:08.261
+00:05:05.201 --> 00:05:07.576
 The other parts follow the same pattern.
 
 67
-00:05:08.311 --> 00:05:16.870
+00:05:07.626 --> 00:05:16.185
 Trades and income also refer to assets, so they wait until the asset master data has been read; there are few of them, so they wait in memory.
 
 68
-00:05:16.920 --> 00:05:23.417
+00:05:16.235 --> 00:05:22.732
 Embedded documents are decoded, their size is compared with the size the file declares, and they get a hash.
 
 69
-00:05:23.467 --> 00:05:27.843
+00:05:22.782 --> 00:05:27.158
 And every template record is kept as XML, with its key fields as columns.
 
 70
-00:05:29.193 --> 00:05:31.923
+00:05:28.508 --> 00:05:31.311
 Here are the three templates of the example.
 
 71
-00:05:31.973 --> 00:05:47.467
+00:05:31.361 --> 00:05:46.679
 Each handler names the template and its version, the share class or portfolio it reports on, and the few fields that are kept as columns: the ongoing costs of the EMT, the SFDR product type of the EET, the number of positions of the TPT.
 
 72
-00:05:47.517 --> 00:05:51.384
+00:05:46.729 --> 00:05:50.699
 A new template version needs a new line here, not a new table.
 
 73
-00:05:52.734 --> 00:05:55.446
+00:05:52.049 --> 00:05:54.761
 Writing happens in one transaction per file.
 
 74
-00:05:55.496 --> 00:06:00.530
+00:05:54.811 --> 00:05:59.845
 If anything goes wrong, everything is rolled back, and the database is as before.
 
 75
-00:06:00.580 --> 00:06:03.794
+00:05:59.895 --> 00:06:03.109
 For speed, rows are written in bulk, not one by one.
 
 76
-00:06:03.844 --> 00:06:11.765
+00:06:03.159 --> 00:06:11.080
 And after the cause of an error has been fixed, the file is simply loaded again; thanks to the document ID, nothing is doubled.
 
 77
-00:06:13.115 --> 00:06:15.973
+00:06:12.430 --> 00:06:15.432
 Not every problem is a reason to reject a file.
 
 78
-00:06:16.023 --> 00:06:17.520
+00:06:15.482 --> 00:06:17.055
 A schema error always is.
 
 79
-00:06:17.570 --> 00:06:24.513
+00:06:17.105 --> 00:06:24.392
 But a business warning, such as an unusually large price change, may be correct; load the data, flag it, and ask.
 
 80
-00:06:24.563 --> 00:06:32.990
+00:06:24.442 --> 00:06:32.183
 A real business error, such as weights that add up to 120 percent, holds the delivery back until the sender corrects it.
 
 81
-00:06:33.040 --> 00:06:35.465
+00:06:32.233 --> 00:06:34.780
 Agree on these rules with your partners.
 
 82
-00:06:36.815 --> 00:06:37.976
+00:06:36.130 --> 00:06:37.291
 How fast can it be?
 
 83
-00:06:38.026 --> 00:06:44.603
+00:06:37.341 --> 00:06:43.918
 With bulk inserts, or the copy command of PostgreSQL, a loader writes thousands of positions per second.
 
 84
-00:06:44.653 --> 00:06:48.937
+00:06:43.968 --> 00:06:48.252
 Large tables load faster when some indexes are built after the load.
 
 85
-00:06:48.987 --> 00:06:54.544
+00:06:48.302 --> 00:06:53.859
 And processing one fund at a time keeps memory small and lets you restart in the middle.
 
 86
-00:06:54.594 --> 00:06:57.667
+00:06:53.909 --> 00:06:56.982
 Speed is rarely the real problem; correctness is.
 
 87
-00:06:59.017 --> 00:07:02.100
+00:06:58.332 --> 00:07:01.683
 Here the example loader runs over the landing folder.
 
 88
-00:07:02.150 --> 00:07:14.042
+00:07:01.733 --> 00:07:12.528
 The month-end file: checked, valid, registered as delivery one, then five funds, eleven share classes, 522 positions, 209 trades and twelve template records in one pass.
 
 89
-00:07:14.092 --> 00:07:21.254
+00:07:12.578 --> 00:07:20.357
 Every position is linked to its asset, the codes are checked, the four portfolios reconcile, and the delivery is released.
 
 90
-00:07:21.304 --> 00:07:23.737
+00:07:20.407 --> 00:07:23.052
 Then the daily prices, then the documents.
 
 91
-00:07:25.087 --> 00:07:26.130
+00:07:24.402 --> 00:07:25.523
 Then a correction.
 
 92
-00:07:26.180 --> 00:07:37.549
+00:07:25.573 --> 00:07:36.193
 The amend names the daily file it corrects; the loader marks all 66 prices and 114 net asset values of that file as replaced, and loads the complete corrected data.
 
 93
-00:07:37.599 --> 00:07:43.987
+00:07:36.243 --> 00:07:43.090
 A file sent by mistake is taken back by a delete: its rows are marked replaced, and nothing new is loaded.
 
 94
-00:07:44.037 --> 00:07:46.963
+00:07:43.140 --> 00:07:46.278
 Nothing is overwritten; both stay in the history.
 
 95
-00:07:48.313 --> 00:07:49.857
+00:07:47.628 --> 00:07:49.172
 And the four broken files.
 
 96
-00:07:49.907 --> 00:07:54.639
+00:07:49.222 --> 00:07:53.954
 The file cut off during transfer fails the cheap check, before any validation.
 
 97
-00:07:54.689 --> 00:07:59.482
+00:07:54.004 --> 00:07:58.797
 The second copy of the daily file is skipped, because its document ID is known.
 
 98
-00:07:59.532 --> 00:08:02.179
+00:07:58.847 --> 00:08:01.494
 The file from an unknown sender is rejected.
 
 99
-00:08:02.229 --> 00:08:06.286
+00:08:01.544 --> 00:08:05.601
 And the file with two elements in the wrong order fails the schema.
 
 100
-00:08:06.336 --> 00:08:11.497
+00:08:05.651 --> 00:08:10.812
 Six loaded, one skipped, three rejected, and the database is exactly as it should be.
 
 101
-00:08:12.847 --> 00:08:14.778
+00:08:12.162 --> 00:08:14.564
 And what is in the database now?
 
 102
-00:08:14.828 --> 00:08:15.830
+00:08:14.614 --> 00:08:15.866
 A look with psql.
 
 103
-00:08:15.880 --> 00:08:18.863
+00:08:15.916 --> 00:08:19.620
 Six deliveries, five funds, eleven share classes.
 
 104
-00:08:18.913 --> 00:08:29.633
+00:08:19.670 --> 00:08:30.039
 285 net asset values and 418 prices: that includes the rows replaced by the correction and the deletion, because nothing is overwritten.
 
 105
-00:08:29.683 --> 00:08:39.042
+00:08:30.089 --> 00:08:37.930
 Four portfolios with 522 positions, 430 assets, 209 trades, nine documents and twelve template records.
 
 106
-00:08:39.092 --> 00:08:40.837
+00:08:37.980 --> 00:08:40.152
 Every number matches the log.
 
 107
-00:08:42.187 --> 00:08:44.620
+00:08:41.502 --> 00:08:43.987
 Before the data is released, reconcile it.
 
 108
-00:08:44.670 --> 00:08:47.813
+00:08:44.037 --> 00:08:47.247
 Do the position values add up to the total net assets?
 
 109
-00:08:47.863 --> 00:08:50.474
+00:08:47.297 --> 00:08:49.480
 Do the weights add up to 100 percent?
 
 110
-00:08:50.524 --> 00:08:53.844
+00:08:49.530 --> 00:08:52.920
 Are the counts plausible compared with the last delivery?
 
 111
-00:08:53.894 --> 00:08:59.165
+00:08:52.970 --> 00:08:58.353
 The two subfunds and the two single funds of the month-end file all reconcile to the cent.
 
 112
-00:08:59.215 --> 00:09:05.255
+00:08:58.403 --> 00:09:04.570
 The data-quality checks of FreeXmlToolkit do the same on the file; the loader repeats them on the data.
 
 113
-00:09:06.605 --> 00:09:08.224
+00:09:05.920 --> 00:09:07.539
 The loader also checks codes.
 
 114
-00:09:08.274 --> 00:09:14.845
+00:09:07.589 --> 00:09:14.160
 Every listed code, such as a price nature or a document type, is compared with the code list of the schema version.
 
 115
-00:09:14.895 --> 00:09:19.220
+00:09:14.210 --> 00:09:18.535
 A code from a newer version than the sender declares is kept with a warning.
 
 116
-00:09:19.270 --> 00:09:24.976
+00:09:18.585 --> 00:09:24.291
 Any other unknown code is an error, because it usually means a mapping problem on the sender's side.
 
 117
-00:09:25.026 --> 00:09:29.524
+00:09:24.341 --> 00:09:28.839
 Findings are stored with the delivery, and a delivery with errors is held back.
 
 118
-00:09:30.874 --> 00:09:34.707
+00:09:30.189 --> 00:09:34.022
 When a delivery fails, the sender needs a report it can act on.
 
 119
-00:09:34.757 --> 00:09:41.918
+00:09:34.072 --> 00:09:41.233
 It names the file and its document ID, the rule that failed, where in the file, what was found and what was expected.
 
 120
-00:09:41.968 --> 00:09:46.663
+00:09:41.283 --> 00:09:45.978
 And it says what happens now: the file was rejected, or loaded with warnings.
 
 121
-00:09:46.713 --> 00:09:51.101
+00:09:46.028 --> 00:09:50.416
 A precise report gets a correction back in minutes, a vague one in days.
 
 122
-00:09:52.451 --> 00:09:55.444
+00:09:51.766 --> 00:09:54.759
 Test the loader as carefully as the generator.
 
 123
-00:09:55.494 --> 00:09:59.678
+00:09:54.809 --> 00:09:58.993
 Use realistic deliveries, with several funds, dates and natures.
 
 124
-00:09:59.728 --> 00:10:06.757
+00:09:59.043 --> 00:10:06.072
 Add broken ones: a file cut off in the middle, an invalid file, a file from an unknown sender, a duplicate.
 
 125
-00:10:06.807 --> 00:10:10.859
+00:10:06.122 --> 00:10:10.174
 Load the same files twice, then a correction, then a deletion.
 
 126
-00:10:10.909 --> 00:10:13.240
+00:10:10.224 --> 00:10:12.555
 Load the generator's output back in.
 
 127
-00:10:13.290 --> 00:10:17.342
+00:10:12.605 --> 00:10:16.657
 The example does all of this with one script, on every change.
 
 128
-00:10:18.692 --> 00:10:20.512
+00:10:18.007 --> 00:10:19.827
 Only then is the data released.
 
 129
-00:10:20.562 --> 00:10:24.914
+00:10:19.877 --> 00:10:24.229
 A status column on the delivery shows the way: loaded, checked, released.
 
 130
-00:10:24.964 --> 00:10:29.256
+00:10:24.279 --> 00:10:28.571
 A function releases a checked delivery and records who did it, and when.
 
 131
-00:10:29.306 --> 00:10:32.574
+00:10:28.621 --> 00:10:31.889
 Reports and downstream systems read only released data.
 
 132
-00:10:32.624 --> 00:10:38.906
+00:10:31.939 --> 00:10:38.221
 Warnings go to the data team, who decide whether to release anyway or to ask the sender for a correction.
 
 133
-00:10:40.256 --> 00:10:50.343
+00:10:39.571 --> 00:10:49.658
 Everything you saw in this film is in the complete example: the loader, the six deliveries and the four broken files, the queries, and the script that runs it all.
 
 134
-00:10:50.393 --> 00:10:57.930
+00:10:49.708 --> 00:10:57.245
 You find it in the FundsXML examples repository on GitHub, in the folder PostgreSQL end to end, also as a single zip file.
 
 135
-00:10:57.980 --> 00:11:02.656
+00:10:57.295 --> 00:11:01.971
 Start a database, run the script, and watch the same log on your own screen.
 
 136
-00:11:04.006 --> 00:11:12.417
+00:11:03.321 --> 00:11:11.732
 That was loading FundsXML: validate first, never twice, streaming with one handler per repeating element, and reconcile before release.
 
 137
-00:11:12.467 --> 00:11:18.058
+00:11:11.782 --> 00:11:17.373
 In the next film, you see the other direction: generating FundsXML from the same database.
 
 138
-00:11:18.108 --> 00:11:19.312
+00:11:17.423 --> 00:11:18.627
 Thanks for watching.
