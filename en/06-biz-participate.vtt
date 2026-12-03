@@ -34,7 +34,7 @@ FundsXML belongs to no single company.
 
 9
 00:00:41.110 --> 00:00:46.178
-It is run by FundsXML dot org, a not-for-profit organisation of the fund industry.
+It is run by FundsXML.org, a not-for-profit organisation of the fund industry.
 
 10
 00:00:46.228 --> 00:00:48.363
@@ -50,7 +50,7 @@ A secretariat organises the work, working groups do the work on the standard, an
 
 13
 00:01:01.323 --> 00:01:04.647
-The Standards Committee, or F S C, is the governing body.
+The Standards Committee, or FSC, is the governing body.
 
 14
 00:01:04.697 --> 00:01:10.803
@@ -94,7 +94,7 @@ It is free, any company or person can apply on the website, and members receive 
 
 24
 00:02:00.956 --> 00:02:10.503
-Second, join a working group: on the About page of fundsxml dot org, a short form asks for your name, your e-mail and the group you are interested in.
+Second, join a working group: on the About page of fundsxml.org, a short form asks for your name, your e-mail and the group you are interested in.
 
 25
 00:02:10.553 --> 00:02:15.942
@@ -110,7 +110,7 @@ The Standards Committee decides on it, and full members have a vote.
 
 28
 00:02:26.360 --> 00:02:30.986
-More than a hundred and ten companies support FundsXML as associate members today.
+More than 110 companies support FundsXML as associate members today.
 
 29
 00:02:31.036 --> 00:02:38.970
@@ -182,7 +182,7 @@ Today a document in FundsXML carries its size, but no checksum, so a receiver ca
 
 46
 00:04:13.902 --> 00:04:20.664
-A change request could propose an optional checksum element with the algorithm, for example S H A two five six.
+A change request could propose an optional checksum element with the algorithm, for example SHA-256.
 
 47
 00:04:20.714 --> 00:04:25.942
@@ -246,7 +246,7 @@ That was how to take part in FundsXML: the committee, the working groups, member
 
 62
 00:05:18.161 --> 00:05:22.738
-You find the contact form on fundsxml dot org, and the schema on GitHub.
+You find the contact form on fundsxml.org, and the schema on GitHub.
 
 63
 00:05:22.788 --> 00:05:26.722

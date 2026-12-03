@@ -106,7 +106,7 @@ The error report is kept with the file, and the sender is told.
 
 27
 00:01:54.648 --> 00:02:00.309
-Remember that FundsXML needs an X S D one point one validator, such as Saxon or Xerces.
+Remember that FundsXML needs an XSD 1.1 validator, such as Saxon or Xerces.
 
 28
 00:02:01.659 --> 00:02:03.639
@@ -246,7 +246,7 @@ Then the keys.
 
 62
 00:04:43.526 --> 00:04:51.350
-For each asset, the loader looks for it by its I S I N, or by the key built from sender, type and the sender's own identifier.
+For each asset, the loader looks for it by its ISIN, or by the key built from sender, type and the sender's own identifier.
 
 63
 00:04:51.400 --> 00:04:53.350
@@ -282,7 +282,7 @@ Here are the three templates of the example.
 
 71
 00:05:31.973 --> 00:05:47.467
-Each handler names the template and its version, the share class or portfolio it reports on, and the few fields that are kept as columns: the ongoing costs of the E M T, the S F D R product type of the E E T, the number of positions of the T P T.
+Each handler names the template and its version, the share class or portfolio it reports on, and the few fields that are kept as columns: the ongoing costs of the EMT, the SFDR product type of the EET, the number of positions of the TPT.
 
 72
 00:05:47.517 --> 00:05:51.384
@@ -318,7 +318,7 @@ But a business warning, such as an unusually large price change, may be correct;
 
 80
 00:06:24.563 --> 00:06:32.990
-A real business error, such as weights that add up to a hundred and twenty percent, holds the delivery back until the sender corrects it.
+A real business error, such as weights that add up to 120 percent, holds the delivery back until the sender corrects it.
 
 81
 00:06:33.040 --> 00:06:35.465
@@ -350,7 +350,7 @@ Here the example loader runs over the landing folder.
 
 88
 00:07:02.150 --> 00:07:14.042
-The month-end file: checked, valid, registered as delivery one, then five funds, eleven share classes, five hundred twenty-two positions, two hundred nine trades and twelve template records in one pass.
+The month-end file: checked, valid, registered as delivery one, then five funds, eleven share classes, 522 positions, 209 trades and twelve template records in one pass.
 
 89
 00:07:14.092 --> 00:07:21.254
@@ -366,7 +366,7 @@ Then a correction.
 
 92
 00:07:26.180 --> 00:07:37.549
-The amend names the daily file it corrects; the loader marks all sixty-six prices and one hundred fourteen net asset values of that file as replaced, and loads the complete corrected data.
+The amend names the daily file it corrects; the loader marks all 66 prices and 114 net asset values of that file as replaced, and loads the complete corrected data.
 
 93
 00:07:37.599 --> 00:07:43.987
@@ -414,11 +414,11 @@ Six deliveries, five funds, eleven share classes.
 
 104
 00:08:18.913 --> 00:08:29.633
-Two hundred eighty-five net asset values and four hundred eighteen prices: that includes the rows replaced by the correction and the deletion, because nothing is overwritten.
+285 net asset values and 418 prices: that includes the rows replaced by the correction and the deletion, because nothing is overwritten.
 
 105
 00:08:29.683 --> 00:08:39.042
-Four portfolios with five hundred twenty-two positions, four hundred thirty assets, two hundred nine trades, nine documents and twelve template records.
+Four portfolios with 522 positions, 430 assets, 209 trades, nine documents and twelve template records.
 
 106
 00:08:39.092 --> 00:08:40.837
@@ -434,7 +434,7 @@ Do the position values add up to the total net assets?
 
 109
 00:08:47.863 --> 00:08:50.474
-Do the weights add up to one hundred percent?
+Do the weights add up to 100 percent?
 
 110
 00:08:50.524 --> 00:08:53.844

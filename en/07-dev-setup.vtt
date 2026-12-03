@@ -26,7 +26,7 @@ The modular form splits it into one file per area, which is easier to read and t
 
 7
 00:00:30.342 --> 00:00:35.907
-The schema uses XSD version one point one, with assertions and conditional rules.
+The schema uses XSD version 1.1, with assertions and conditional rules.
 
 8
 00:00:35.957 --> 00:00:44.573
@@ -74,7 +74,7 @@ Click it to open the FundsXML panel.
 
 19
 00:01:27.381 --> 00:01:33.248
-At the top, you choose the schema version, here four point two point eleven, the current release.
+At the top, you choose the schema version, here 4.2.11, the current release.
 
 20
 00:01:33.298 --> 00:01:35.871
@@ -122,7 +122,7 @@ The flat schema opens next to your document.
 
 31
 00:02:32.033 --> 00:02:38.902
-The status bar shows it right away: an XSD one point one schema, so it needs an XSD one point one validator.
+The status bar shows it right away: an XSD 1.1 schema, so it needs an XSD 1.1 validator.
 
 32
 00:02:38.952 --> 00:02:45.180
@@ -150,7 +150,7 @@ FreeXmlToolkit is not the only tool.
 
 38
 00:03:11.137 --> 00:03:18.597
-On the command line, Saxon or Xerces validate files in scripts and build pipelines; both support XSD one point one.
+On the command line, Saxon or Xerces validate files in scripts and build pipelines; both support XSD 1.1.
 
 39
 00:03:18.647 --> 00:03:25.584

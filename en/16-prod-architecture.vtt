@@ -42,7 +42,7 @@ Insurers need the full portfolio and the Tripartite Template for Solvency two.
 
 11
 00:00:51.665 --> 00:00:56.102
-Distributors need the European MiFID and E S G templates, and documents.
+Distributors need the European MiFID and ESG templates, and documents.
 
 12
 00:00:56.152 --> 00:01:00.901
@@ -90,7 +90,7 @@ A good setup collects them in one place first, often a database, where the data 
 
 23
 00:01:41.094 --> 00:01:49.704
-From there, a generator writes the file each partner needs, it is validated, and it travels by S F T P, through an A P I or to a portal.
+From there, a generator writes the file each partner needs, it is validated, and it travels by SFTP, through an API or to a portal.
 
 24
 00:01:51.054 --> 00:01:52.297
@@ -162,11 +162,11 @@ How does the file travel?
 
 41
 00:02:54.106 --> 00:02:56.790
-Most often by S F T P, on a fixed schedule.
+Most often by SFTP, on a fixed schedule.
 
 42
 00:02:56.840 --> 00:02:59.206
-More and more partners offer an A P I.
+More and more partners offer an API.
 
 43
 00:02:59.256 --> 00:03:03.021
@@ -178,7 +178,7 @@ E-mail is still common, but it is hard to automate and to monitor, so it should 
 
 45
 00:03:10.539 --> 00:03:13.574
-With S F T P, a few rules prevent most problems.
+With SFTP, a few rules prevent most problems.
 
 46
 00:03:13.624 --> 00:03:18.395
@@ -294,7 +294,7 @@ Operations runs the daily deliveries and talks to the partners.
 
 74
 00:05:07.891 --> 00:05:11.541
-And I T looks after the systems, the transfers and security.
+And IT looks after the systems, the transfers and security.
 
 75
 00:05:11.591 --> 00:05:16.166

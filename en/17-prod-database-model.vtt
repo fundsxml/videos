@@ -90,7 +90,7 @@ A portfolio belongs to a fund and a date, its positions point to the assets, and
 
 23
 00:01:59.680 --> 00:02:07.305
-Around this core come the transactions, the documents and the regulatory templates: twenty-three tables in all, in eight files.
+Around this core come the transactions, the documents and the regulatory templates: 23 tables in all, in eight files.
 
 24
 00:02:08.655 --> 00:02:10.416
@@ -98,11 +98,11 @@ Here is the table definition.
 
 25
 00:02:10.466 --> 00:02:21.410
-The columns follow the FundsXML elements, so that the mapping stays easy to read: the fund has its L E I, its name, its currency and, for a subfund, the umbrella it belongs to.
+The columns follow the FundsXML elements, so that the mapping stays easy to read: the fund has its LEI, its name, its currency and, for a subfund, the umbrella it belongs to.
 
 26
 00:02:21.460 --> 00:02:24.221
-The share class has its I S I N and the fund.
+The share class has its ISIN and the fund.
 
 27
 00:02:24.271 --> 00:02:31.030
@@ -146,7 +146,7 @@ The month-end file holds four funds: an umbrella with two subfunds, and two sing
 
 37
 00:03:12.137 --> 00:03:19.673
-Together that is twenty-four valuation days, two hundred sixty-four prices and five hundred twenty-two positions, in one file.
+Together that is 24 valuation days, 264 prices and 522 positions, in one file.
 
 38
 00:03:19.723 --> 00:03:24.430
@@ -210,7 +210,7 @@ These positions have the same shape as the fund's own, so they go into the same 
 
 53
 00:04:47.038 --> 00:04:49.293
-The example has seventy-three of them.
+The example has 73 of them.
 
 54
 00:04:49.343 --> 00:04:55.720
@@ -250,11 +250,11 @@ So the database needs its own keys, based on the ISIN, the LEI or the sender's o
 
 63
 00:05:45.427 --> 00:05:47.441
-And not every asset has an I S I N.
+And not every asset has an ISIN.
 
 64
 00:05:47.491 --> 00:05:55.817
-Cash accounts, over-the-counter derivatives and currency forwards usually have none; in the example, forty-five of four hundred thirty assets.
+Cash accounts, over-the-counter derivatives and currency forwards usually have none; in the example, 45 of 430 assets.
 
 65
 00:05:55.867 --> 00:06:01.067
@@ -330,7 +330,7 @@ The fund's own trades and its income belong to the portfolio of a date.
 
 83
 00:07:32.564 --> 00:07:40.615
-The month-end file of the example brings sixty-seven flows, three distributions, two hundred nine trades and sixty-eight income records.
+The month-end file of the example brings 67 flows, three distributions, 209 trades and 68 income records.
 
 84
 00:07:40.665 --> 00:07:43.653
@@ -362,7 +362,7 @@ Regulatory templates are a world of their own: hundreds of fields each, and a ne
 
 91
 00:08:27.479 --> 00:08:42.526
-The example keeps every template record in one table: the template, its version, the share class, the record as XML, and the few fields it reports on as columns, such as the ongoing costs of the E M T or the S F D R product type of the E E T.
+The example keeps every template record in one table: the template, its version, the share class, the record as XML, and the few fields it reports on as columns, such as the ongoing costs of the EMT or the SFDR product type of the EET.
 
 92
 00:08:42.576 --> 00:08:46.331

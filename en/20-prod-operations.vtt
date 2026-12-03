@@ -106,7 +106,7 @@ And missing deliveries.
 
 27
 00:01:53.775 --> 00:01:59.521
-Each class has its own handling and its own owner: operations, I T, or the data team.
+Each class has its own handling and its own owner: operations, IT, or the data team.
 
 28
 00:02:00.871 --> 00:02:04.388
@@ -146,7 +146,7 @@ An example.
 
 37
 00:02:28.628 --> 00:02:36.358
-At ten past seven, the reconciliation raises an alert: the weights of a portfolio add up to a hundred and twenty percent.
+At ten past seven, the reconciliation raises an alert: the weights of a portfolio add up to 120 percent.
 
 38
 00:02:36.408 --> 00:02:41.501
@@ -170,7 +170,7 @@ Do the positions add up to the total net assets?
 
 43
 00:02:58.896 --> 00:03:01.317
-Do the weights reach one hundred percent?
+Do the weights reach 100 percent?
 
 44
 00:03:01.367 --> 00:03:05.294
@@ -194,7 +194,7 @@ The sender answers with a correction delivery.
 
 49
 00:03:25.500 --> 00:03:32.111
-For feedback from distributors there is even a template of its own, the E F T, which FundsXML carries as well.
+For feedback from distributors there is even a template of its own, the EFT, which FundsXML carries as well.
 
 50
 00:03:33.461 --> 00:03:37.431
@@ -422,7 +422,7 @@ That was the last film of the series FundsXML in production.
 
 106
 00:07:36.969 --> 00:07:45.310
-You find the complete example in the FundsXML examples repository on GitHub, and the community and the working groups on fundsxml dot org.
+You find the complete example in the FundsXML examples repository on GitHub, and the community and the working groups on fundsxml.org.
 
 107
 00:07:45.360 --> 00:07:46.526

@@ -22,7 +22,7 @@ Each position starts with a UniqueID, and identifiers like the ISIN.
 
 6
 00:00:25.619 --> 00:00:34.523
-Then come its currency, here the US dollar, its total value in the fund currency, and its weight: one point two one percent of the net asset value.
+Then come its currency, here the US dollar, its total value in the fund currency, and its weight: 1.21 percent of the net asset value.
 
 7
 00:00:34.573 --> 00:00:39.275
@@ -94,7 +94,7 @@ The UniqueID is the anchor.
 
 24
 00:01:58.859 --> 00:02:12.418
-Then come its identifiers and its name, its currency, and the asset type, a two-letter code: E Q for equity, B O for bond, S C for a fund's share class, O P for an option, F X for a currency forward, and so on.
+Then come its identifiers and its name, its currency, and the asset type, a two-letter code: EQ for equity, BO for bond, SC for a fund's share class, OP for an option, FX for a currency forward, and so on.
 
 25
 00:02:12.468 --> 00:02:22.268
@@ -106,7 +106,7 @@ Now a bond, from the position to its asset.
 
 27
 00:02:26.052 --> 00:02:32.776
-The position holds a nominal of six point two million euro, at a price of one hundred five point three six percent.
+The position holds a nominal of 6.2 million euro, at a price of 105.36 percent.
 
 28
 00:02:32.826 --> 00:02:39.080
@@ -114,7 +114,7 @@ Nominal times price gives the market value, and the interest accrued since the l
 
 29
 00:02:39.130 --> 00:02:52.394
-On the asset side, the bond is described once: a government bond of a fictional state, with its issuer and the issuer's LEI, the maturity date in October twenty forty-five, and a fixed coupon of three point seven five percent.
+On the asset side, the bond is described once: a government bond of a fictional state, with its issuer and the issuer's LEI, the maturity date in October 2045, and a fixed coupon of 3.75 percent.
 
 30
 00:02:53.279 --> 00:02:55.914
@@ -122,11 +122,11 @@ And a fund unit, here an exchange-traded fund.
 
 31
 00:02:55.964 --> 00:03:00.524
-The position holds about forty-one thousand shares at eighty-three euro eighty.
+The position holds about 41,000 shares at 83.80 euro.
 
 32
 00:03:00.574 --> 00:03:07.061
-The asset is of type S C, a share class of another fund, with the management company of that fund as its issuer.
+The asset is of type SC, a share class of another fund, with the management company of that fund as its issuer.
 
 33
 00:03:07.111 --> 00:03:14.005
@@ -138,7 +138,7 @@ Here is a currency forward.
 
 35
 00:03:16.251 --> 00:03:26.296
-On the asset side: buy about twenty-one million dollars, sell about eighteen million euro, at an agreed rate, with maturity in December, and the counterparty with its LEI.
+On the asset side: buy about 21 million dollars, sell about 18 million euro, at an agreed rate, with maturity in December, and the counterparty with its LEI.
 
 36
 00:03:26.346 --> 00:03:32.436

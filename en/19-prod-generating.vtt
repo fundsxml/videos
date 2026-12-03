@@ -62,11 +62,11 @@ The partner register answers it: which funds a partner receives, which kinds of 
 
 16
 00:01:22.125 --> 00:01:31.021
-In the example, the distributor receives the umbrella and the multi-asset fund, with three days of prices, the documents and the E M T and E E T.
+In the example, the distributor receives the umbrella and the multi-asset fund, with three days of prices, the documents and the EMT and EET.
 
 17
 00:01:31.071 --> 00:01:35.154
-The insurer receives two funds with their portfolios and the T P T.
+The insurer receives two funds with their portfolios and the TPT.
 
 18
 00:01:35.204 --> 00:01:39.658
@@ -82,7 +82,7 @@ Templates write the XML directly from the query results; simple and easy to read
 
 21
 00:01:49.139 --> 00:01:54.531
-X S L T transforms an intermediate XML, for example from the database, into FundsXML.
+XSLT transforms an intermediate XML, for example from the database, into FundsXML.
 
 22
 00:01:54.581 --> 00:02:03.431
@@ -98,7 +98,7 @@ Templates suit small and medium deliveries and teams that like to see the XML.
 
 25
 00:02:10.435 --> 00:02:13.486
-X S L T suits setups where the data is already XML.
+XSLT suits setups where the data is already XML.
 
 26
 00:02:13.536 --> 00:02:22.423
@@ -138,7 +138,7 @@ The values come from the tables you saw in the earlier films, current and releas
 
 35
 00:03:07.202 --> 00:03:12.739
-The order of the elements follows the schema exactly, because X S D sequences are strict.
+The order of the elements follows the schema exactly, because XSD sequences are strict.
 
 36
 00:03:14.089 --> 00:03:17.969
@@ -150,7 +150,7 @@ The distributor's file has an umbrella with two subfunds and a single fund, nine
 
 38
 00:03:28.735 --> 00:03:35.592
-The insurer's file has two funds with their month-end portfolios and the one hundred seventy-seven assets they hold.
+The insurer's file has two funds with their month-end portfolios and the 177 assets they hold.
 
 39
 00:03:35.642 --> 00:03:37.497
@@ -202,7 +202,7 @@ An empty element is not the same as a missing one, and it often fails validation
 
 51
 00:04:31.427 --> 00:04:34.195
-Never write placeholders such as N A or zero.
+Never write placeholders such as NA or zero.
 
 52
 00:04:34.245 --> 00:04:43.211
@@ -230,7 +230,7 @@ Booleans are true or false.
 
 58
 00:05:02.602 --> 00:05:04.085
-The file is U T F eight.
+The file is UTF-8.
 
 59
 00:05:04.135 --> 00:05:07.790
@@ -302,7 +302,7 @@ Test every version you deliver, against its own schema.
 
 76
 00:06:31.711 --> 00:06:37.939
-Partners have wishes: one wants the E S G template, another only some share classes, a third no documents.
+Partners have wishes: one wants the ESG template, another only some share classes, a third no documents.
 
 77
 00:06:37.989 --> 00:06:40.486
@@ -366,11 +366,11 @@ One more test is cheap and finds a lot: load the generated file again, with the 
 
 92
 00:08:13.220 --> 00:08:21.318
-Every asset must be found again: by its I S I N, or, for assets without one, by the key the generator wrote as other identifier.
+Every asset must be found again: by its ISIN, or, for assets without one, by the key the generator wrote as other identifier.
 
 93
 00:08:21.368 --> 00:08:26.855
-In the log, the four hundred thirty assets are all known: not one new asset is created.
+In the log, the 430 assets are all known: not one new asset is created.
 
 94
 00:08:26.905 --> 00:08:29.974

@@ -118,7 +118,7 @@ Let us try it on a large file.
 
 30
 00:02:34.141 --> 00:02:43.158
-The examples repository also has a script that writes a sample with any number of positions: here half a million, a file of a hundred and five megabytes.
+The examples repository also has a script that writes a sample with any number of positions: here half a million, a file of 105 megabytes.
 
 31
 00:02:43.208 --> 00:02:48.728
@@ -126,7 +126,7 @@ The streaming script reads it in about five seconds, with a peak memory of eight
 
 32
 00:02:48.778 --> 00:02:51.928
-And the weights add up to exactly one hundred percent.
+And the weights add up to exactly 100 percent.
 
 33
 00:02:53.278 --> 00:02:55.661
@@ -134,7 +134,7 @@ Many teams prefer to work with classes.
 
 34
 00:02:55.711 --> 00:03:02.647
-Generate them from the schema: JAXB for Java, xsdata for Python, or the XML schema tools of dot net for C sharp.
+Generate them from the schema: JAXB for Java, xsdata for Python, or the XML schema tools of .NET for C#.
 
 35
 00:03:02.697 --> 00:03:08.697
