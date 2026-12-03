@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url><loc>https://fundsxml.github.io/videos/</loc></url>
   <url>
-    <loc>https://fundsxml.github.io/videos/</loc>
+    <loc>https://fundsxml.github.io/videos/biz-why/</loc>
     <video:video>
       <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/01-biz-why.jpg</video:thumbnail_loc>
       <video:title>Why fund data needs a standard</video:title>
@@ -12,6 +13,9 @@
       <video:publication_date>2026-11-24T15:49:14+01:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
+  </url>
+  <url>
+    <loc>https://fundsxml.github.io/videos/biz-content/</loc>
     <video:video>
       <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/02-biz-content.jpg</video:thumbnail_loc>
       <video:title>What a FundsXML delivery contains</video:title>
@@ -21,6 +25,9 @@
       <video:publication_date>2026-11-24T15:49:14+01:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
+  </url>
+  <url>
+    <loc>https://fundsxml.github.io/videos/biz-regulatory/</loc>
     <video:video>
       <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/03-biz-regulatory.jpg</video:thumbnail_loc>
       <video:title>Regulatory reporting with FundsXML</video:title>
@@ -30,6 +37,9 @@
       <video:publication_date>2026-11-24T15:49:14+01:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
+  </url>
+  <url>
+    <loc>https://fundsxml.github.io/videos/biz-quality/</loc>
     <video:video>
       <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/04-biz-quality.jpg</video:thumbnail_loc>
       <video:title>Trust in the data: quality and control</video:title>
@@ -39,6 +49,9 @@
       <video:publication_date>2026-11-24T15:49:14+01:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
+  </url>
+  <url>
+    <loc>https://fundsxml.github.io/videos/biz-project/</loc>
     <video:video>
       <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/05-biz-project.jpg</video:thumbnail_loc>
       <video:title>Introducing FundsXML: a project from A to Z</video:title>
@@ -48,6 +61,9 @@
       <video:publication_date>2026-11-24T15:49:14+01:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
+  </url>
+  <url>
+    <loc>https://fundsxml.github.io/videos/biz-participate/</loc>
     <video:video>
       <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/06-biz-participate.jpg</video:thumbnail_loc>
       <video:title>Taking part in FundsXML</video:title>
@@ -57,6 +73,9 @@
       <video:publication_date>2026-11-26T18:23:16+01:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
+  </url>
+  <url>
+    <loc>https://fundsxml.github.io/videos/dev-setup/</loc>
     <video:video>
       <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/07-dev-setup.jpg</video:thumbnail_loc>
       <video:title>Set up FreeXmlToolkit for FundsXML</video:title>
@@ -66,6 +85,9 @@
       <video:publication_date>2026-11-26T19:14:58+01:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
+  </url>
+  <url>
+    <loc>https://fundsxml.github.io/videos/dev-anatomy/</loc>
     <video:video>
       <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/08-dev-anatomy.jpg</video:thumbnail_loc>
       <video:title>Anatomy of a delivery: structure and ControlData</video:title>
@@ -75,6 +97,9 @@
       <video:publication_date>2026-11-26T19:14:58+01:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
+  </url>
+  <url>
+    <loc>https://fundsxml.github.io/videos/dev-funds/</loc>
     <video:video>
       <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/09-dev-funds.jpg</video:thumbnail_loc>
       <video:title>Funds, share classes and NAV</video:title>
@@ -84,6 +109,9 @@
       <video:publication_date>2026-11-26T19:14:58+01:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
+  </url>
+  <url>
+    <loc>https://fundsxml.github.io/videos/dev-portfolio/</loc>
     <video:video>
       <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/10-dev-portfolio.jpg</video:thumbnail_loc>
       <video:title>Portfolios and asset master data</video:title>
@@ -93,6 +121,9 @@
       <video:publication_date>2026-11-26T19:14:58+01:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
+  </url>
+  <url>
+    <loc>https://fundsxml.github.io/videos/dev-transactions/</loc>
     <video:video>
       <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/11-dev-transactions.jpg</video:thumbnail_loc>
       <video:title>Transactions and investor flows</video:title>
@@ -102,6 +133,9 @@
       <video:publication_date>2026-11-26T19:14:58+01:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
+  </url>
+  <url>
+    <loc>https://fundsxml.github.io/videos/dev-regulatory/</loc>
     <video:video>
       <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/12-dev-regulatory.jpg</video:thumbnail_loc>
       <video:title>Regulatory templates in XML</video:title>
@@ -111,6 +145,9 @@
       <video:publication_date>2026-11-26T19:14:58+01:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
+  </url>
+  <url>
+    <loc>https://fundsxml.github.io/videos/dev-documents/</loc>
     <video:video>
       <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/13-dev-documents.jpg</video:thumbnail_loc>
       <video:title>Documents: link, embed, extract</video:title>
@@ -120,6 +157,9 @@
       <video:publication_date>2026-11-26T18:23:16+01:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
+  </url>
+  <url>
+    <loc>https://fundsxml.github.io/videos/dev-validate/</loc>
     <video:video>
       <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/14-dev-validate.jpg</video:thumbnail_loc>
       <video:title>Validate and check data quality</video:title>
@@ -129,6 +169,9 @@
       <video:publication_date>2026-11-26T19:14:58+01:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
+  </url>
+  <url>
+    <loc>https://fundsxml.github.io/videos/dev-query/</loc>
     <video:video>
       <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/15-dev-query.jpg</video:thumbnail_loc>
       <video:title>Query, transform and integrate</video:title>
@@ -138,6 +181,9 @@
       <video:publication_date>2026-11-26T19:14:58+01:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
+  </url>
+  <url>
+    <loc>https://fundsxml.github.io/videos/prod-architecture/</loc>
     <video:video>
       <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/16-prod-architecture.jpg</video:thumbnail_loc>
       <video:title>A FundsXML delivery chain</video:title>
@@ -147,6 +193,9 @@
       <video:publication_date>2026-11-26T18:23:16+01:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
+  </url>
+  <url>
+    <loc>https://fundsxml.github.io/videos/prod-database-model/</loc>
     <video:video>
       <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/17-prod-database-model.jpg</video:thumbnail_loc>
       <video:title>FundsXML in a database</video:title>
@@ -156,6 +205,9 @@
       <video:publication_date>2026-11-26T18:23:16+01:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
+  </url>
+  <url>
+    <loc>https://fundsxml.github.io/videos/prod-loading/</loc>
     <video:video>
       <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/18-prod-loading.jpg</video:thumbnail_loc>
       <video:title>Loading FundsXML files</video:title>
@@ -165,6 +217,9 @@
       <video:publication_date>2026-11-26T18:23:16+01:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
+  </url>
+  <url>
+    <loc>https://fundsxml.github.io/videos/prod-generating/</loc>
     <video:video>
       <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/19-prod-generating.jpg</video:thumbnail_loc>
       <video:title>Generating FundsXML</video:title>
@@ -174,6 +229,9 @@
       <video:publication_date>2026-11-26T18:23:16+01:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
+  </url>
+  <url>
+    <loc>https://fundsxml.github.io/videos/prod-operations/</loc>
     <video:video>
       <video:thumbnail_loc>https://fundsxml.github.io/videos/posters/20-prod-operations.jpg</video:thumbnail_loc>
       <video:title>Running FundsXML in daily operations</video:title>
